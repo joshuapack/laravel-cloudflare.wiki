@@ -1,4 +1,4 @@
-What we got here are some custom methods, that allow you to do some things that pass back as a [Laravel Collection](https://laravel.com/docs/8.x/collections)
+What we got here are some custom methods, that allow you to do some things that pass back as a [Laravel Collection](https://laravel.com/docs/8.x/collections). Click on the Cloudflare API to see Example Responses.
 
 # Custom Methods
 ## listZones
@@ -77,7 +77,7 @@ Example:
 ## getRecordDetails
 * string $recordId
 
-This is a direct call to [Cloudflares API List DNS Records](https://api.cloudflare.com/#dns-records-for-a-zone-list-dns-records)
+This is a direct call to [Cloudflares API DNS Record Details](https://api.cloudflare.com/#dns-records-for-a-zone-dns-record-details)
 
 Example:
 ```
@@ -91,14 +91,14 @@ Example:
 * string $recordId
 * array $details
 
-This is a direct call to [Cloudflares API List DNS Records](https://api.cloudflare.com/#dns-records-for-a-zone-list-dns-records)
+This is a direct call to [Cloudflares API Update DNS Record](https://api.cloudflare.com/#dns-records-for-a-zone-update-dns-record)
 
 Example:
 ```
     public function handle()
     {
         $this->cloudflare->updateRecordDetails('235b53n5b4314523523', [
-
+            "type":"A","name":"hightekdesigns.com","content":"127.0.0.1","ttl":1,"proxied":true
         ]);
     }
 ```
@@ -106,7 +106,7 @@ Example:
 ## deleteRecord
 * string $recordId
 
-This is a direct call to [Cloudflares API List DNS Records](https://api.cloudflare.com/#dns-records-for-a-zone-list-dns-records)
+This is a direct call to [Cloudflares API Delete DNS Record](https://api.cloudflare.com/#dns-records-for-a-zone-delete-dns-record)
 
 Example:
 ```
@@ -119,7 +119,7 @@ Example:
 ## listIPs
 * string $recordId
 
-This is a direct call to [Cloudflares API List DNS Records](https://api.cloudflare.com/#dns-records-for-a-zone-list-dns-records)
+This is a direct call to [Cloudflares API IP Details](https://api.cloudflare.com/#cloudflare-ips-cloudflare-ip-details)
 
 Example:
 ```
