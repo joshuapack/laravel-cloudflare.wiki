@@ -6,7 +6,7 @@ This wiki is just so you can checkout the documentation. Cloudflare has decent d
 * [Installation & Getting Started](https://github.com/joshuapack/laravel-cloudflare/wiki/Getting-Started)
 ### Documentation
 * [Custom Methods](https://github.com/joshuapack/laravel-cloudflare/wiki/Custom-Methods)
-* [Direct Queries]()
-  * [queryDNS()]()
+* Direct Queries
+  * [queryDNS()](https://github.com/joshuapack/laravel-cloudflare/wiki/queryDNS())
   * [queryZones()]()
   * [queryZoneSettings()]()
