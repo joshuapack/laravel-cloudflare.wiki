@@ -8,5 +8,7 @@ This wiki is just so you can checkout the documentation. Cloudflare has decent d
 * [Custom Methods](https://github.com/joshuapack/laravel-cloudflare/wiki/Custom-Methods)
 * [Direct Queries](https://github.com/joshuapack/laravel-cloudflare/wiki/Direct-Queries)
   * [queryDNS()](https://github.com/joshuapack/laravel-cloudflare/wiki/queryDNS())
+  * queryFirewall()
+  * queryFirewallSettings()
   * [queryZones()](https://github.com/joshuapack/laravel-cloudflare/wiki/queryZones())
   * [queryZoneSettings()](https://github.com/joshuapack/laravel-cloudflare/wiki/queryZoneSettings())
