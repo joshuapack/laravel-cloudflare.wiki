@@ -1,4 +1,4 @@
-This new method allows access to all the EndPoints within the [Cloudflare SDK](https://github.com/cloudflare/cloudflare-php). Make sure to take a look at the [Cloudflare API Documentation](https://api.cloudflare.com/).
+This new method allows access to all the EndPoints within the [Cloudflare SDK EndPoints](https://github.com/cloudflare/cloudflare-php/tree/master/src/Endpoints). Make sure to take a look at the [Cloudflare API Documentation](https://api.cloudflare.com/).
 
 ## Endpoints available
 
