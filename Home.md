@@ -12,3 +12,4 @@ This wiki is just so you can checkout the documentation. Cloudflare has decent d
   * queryFirewallSettings()
   * [queryZones()](https://github.com/joshuapack/laravel-cloudflare/wiki/queryZones())
   * [queryZoneSettings()](https://github.com/joshuapack/laravel-cloudflare/wiki/queryZoneSettings())
+* [Query CloudFlare](https://github.com/joshuapack/laravel-cloudflare/wiki/Query-Cloudflare)
