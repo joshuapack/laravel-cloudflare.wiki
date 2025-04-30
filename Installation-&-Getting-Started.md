@@ -2,6 +2,12 @@ Install the package by requiring it in composer.
 
 `composer require joshuapack/laravel-cloudflare`
 
+You no longer need Email and API Key combo and can now setup a token.
+Depending on your needs, you can create an Edit zone DNS API token. See https://developers.cloudflare.com/fundamentals/api/get-started/create-token/
+In your `.env` file add `CLOUDFLARE_API_TOKEN` with your API token.
+
+Below is how to use your email and API Key:
+
 Make sure you have the following information:
 1. Your Cloudflare email, simple, the one you use to log in with.
 2. Your Cloudflare API Key, found in your account settings.
@@ -12,7 +18,7 @@ Put them in your `.env` as the following, obviously and respectively.
 2. `CLOUDFLARE_API_KEY`
 3. (Optional) `CLOUDFLARE_ZONE_ID`
 
-When using Laravel 8, the service should automatically be included and ready to use.
+When using Laravel 10-12, the service should automatically be included and ready to use.
 
 In my examples, I will be referring to the code `app()->make('laravel-cloudflare')` in accessing the service. You can set it to a variable or property so you can access it within that class easier.
 
